@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pop-up Ekstensi Interaktif</title>
+    <!-- Tailwind CDN Dihapus & Styling Ditanamkan untuk Kepatuhan CSP -->
+    <style>
+        /* Mengatur ukuran dan font dasar */
+        body {
+            width: 300px; 
+            min-height: 150px;
+            padding: 1rem;
+            font-family: Arial, sans-serif; /* Menggunakan font default yang aman */
+            background-color: #f3f4f6; /* bg-gray-100 */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            gap: 1rem; /* space-y-4 */
+        }
+        
+        /* Judul */
+        h1 {
+            font-size: 1.5rem; /* text-2xl */
+            font-weight: 800; /* font-extrabold */
+            color: #2563eb; /* text-blue-600 */
+        }
+
+        /* Area Pesan Status */
+        #statusMessage {
+            width: 100%;
+            padding: 0.75rem;
+            background-color: white;
+            border: 1px solid #e5e7eb; /* border-gray-200 */
+            border-radius: 0.5rem; /* rounded-lg */
+            box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.05); /* shadow-inner */
+            font-size: 0.875rem; /* text-sm */
+            text-align: center;
+            color: #4b5563; /* text-gray-700 */
+        }
+
+        /* Styling Dasar Tombol */
+        .btn {
+            width: 100%;
+            font-weight: bold;
+            padding: 0.5rem 1rem;
+            border-radius: 0.75rem; /* rounded-xl */
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1); /* shadow-lg */
+            transition: all 0.2s ease-in-out;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover:not(:disabled) {
+            transform: scale(1.02);
+        }
+
+        .btn:disabled {
+            background-color: #9ca3af; /* bg-gray-400 */
+            cursor: not-allowed;
+            box-shadow: none;
+        }
+
+        /* Tombol Aksi Bawaan (Indigo) */
+        .bg-indigo-500 {
+            background-color: #6366f1; /* bg-indigo-500 */
+        }
+        .bg-indigo-500:hover:not(:disabled) {
+            background-color: #4f46e5; /* hover:bg-indigo-600 */
+        }
+
+        /* Tombol Gemini (Emerald) */
+        .bg-emerald-500 {
+            background-color: #10b981; /* bg-emerald-500 */
+        }
+        .bg-emerald-500:hover:not(:disabled) {
+            background-color: #059669; /* hover:bg-emerald-600 */
+        }
+        
+        /* Tombol Default (Abu-abu Tua) untuk tombol baru */
+        .bg-gray-700 {
+            background-color: #374151; /* bg-gray-700 */
+        }
+        .bg-gray-700:hover:not(:disabled) {
+            background-color: #1f2937; /* hover:bg-gray-800 */
+        }
+
+        /* Styling untuk pesan error (diatur oleh JS) */
+        .error-message {
+            background-color: #fee2e2; /* bg-red-200 */
+            color: #b91c1c; /* text-red-800 */
+        }
+
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center">
+
+    <div class="container">
+        
+        <!-- Judul Utama -->
+        <h1>
+            Ekstensi Berfungsi!
+        </h1>
+        
+        <!-- Area Pesan Status -->
+        <div id="statusMessage">
+            Tekan tombol untuk interaksi...
+        </div>
+
+        <!-- WADAH BARU UNTUK SEMUA TOMBOL (DIISI OLEH JAVASCRIPT) -->
+        <div id="buttons-container" class="w-full flex flex-col items-center space-y-4">
+            <!-- Tombol akan dibuat di sini oleh popup.js -->
+        </div>
+
+    </div>
+
+    <!-- PENTING: JavaScript dipisahkan ke file eksternal untuk mematuhi CSP -->
+    <script src="popup.js"></script>
+
+</body>
+</html>

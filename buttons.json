@@ -1,0 +1,42 @@
+[
+    { 
+        "id": "actionButton", 
+        "successMsg": "Berhasil mengirim. Sekarang, buat file Content Script untuk menerima perintah ini!",
+        "errorMsg": "Pesan terkirim, tapi Content Script mungkin tidak aktif di tab ini.",
+        "isExternalLink": false
+    },
+    { 
+        "id": "git", 
+        "successMsg": "Berhasil mengirim. Sekarang, buat file Content Script untuk menerima perintah ini!",
+        "errorMsg": "Pesan terkirim, tapi Content Script mungkin tidak aktif di tab ini.",
+        "url": "https://github.com/ninofelino12/v0-house-sales-app",
+        "isExternalLink":true
+    },
+    { 
+        "id": "vercelButton", 
+        "successMsg": "Berhasil mengirim. Sekarang, buat file Content Script untuk menerima perintah ini!",
+        "errorMsg": "Pesan terkirim, tapi Content Script mungkin tidak aktif di tab ini.",
+        "url": "https://vercel.com/ninofelinos-projects",
+        "isExternalLink":true
+    },
+    { 
+        "id": "Home", 
+        "successMsg": "Berhasil mengirim. Sekarang, buat file Content Script untuk menerima perintah ini!",
+        "errorMsg": "Pesan terkirim, tapi Content Script mungkin tidak aktif di tab ini.",
+        "url": "https://v0-house-sales-app.vercel.app/",
+        "isExternalLink":true
+    }, { 
+        "id": "VoApp", 
+        "successMsg": "Berhasil mengirim. Sekarang, buat file Content Script untuk menerima perintah ini!",
+        "errorMsg": "Pesan terkirim, tapi Content Script mungkin tidak aktif di tab ini.",
+        "url": "https://v0-house-sales-app.vercel.app/",
+        "isExternalLink":true
+    },
+    { 
+        "id": "geminiButton", 
+        "successMsg": "Membuka Google Gemini di jendela baru...",
+        "errorMsg": "Tidak ada API Chrome (windows atau tabs) yang tersedia untuk membuka URL.",
+        "url": "https://gemini.google.com/",
+        "isExternalLink": true
+    }
+]
